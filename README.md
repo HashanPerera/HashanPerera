@@ -10,7 +10,7 @@ Alongside my professional QA experience, I work on personal projects to develop 
 
 I'm also interested in IT Support, technical troubleshooting, system administration, and expanding my practical IT knowledge.
 
-### 🛠️ Technical Skills
+### 🧑‍💻 Technical Skills
 
 **Software Testing**
 - Manual Testing
