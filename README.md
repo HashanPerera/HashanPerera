@@ -6,7 +6,7 @@ I'm an IT professional and Computing and Information Systems graduate with 2.5 y
 
 I have experience in manual testing, API testing, database testing, SQL data validation, and performance testing. I also have experience working in Agile/Scrum environments.
 
-Alongside my professional QA experience, I work on personal projects to develop my skills in test automation using Playwright and JavaScript.
+Alongside my professional QA experience, I work on personal projects to develop my skills in test automation using Playwright and python.
 
 I'm also interested in IT Support, technical troubleshooting, system administration, and expanding my practical IT knowledge.
 
