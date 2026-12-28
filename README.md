@@ -46,7 +46,7 @@ I'm also interested in IT Support, technical troubleshooting, system administrat
 
 ### 🚀 Featured Projects
 
-- **Playwright Automation** – Personal test automation practice using Playwright and JavaScript.
+- **Playwright Automation** – Personal test automation practice using Playwright and python.
 - **Python Learning Projects** – Practical exercises and programming fundamentals.
 - **Web Development Projects** – HTML, CSS and JavaScript practice projects.
 - **C# Projects** – Basic application development and programming practice.
